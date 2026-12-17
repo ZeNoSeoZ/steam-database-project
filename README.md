@@ -46,4 +46,12 @@ There are 6 tables. In order, they are:
 - **Reviews** - shows the reviews
 - **Library** - shows the player's library
 
+
 You can also use this code on your own computer to run your own queries.
+
+---
+
+## Screenshots
+
+![Games cədvəli](screenshots/games.png)
+![Purchases JOIN sorğusu](screenshots/join.png)
